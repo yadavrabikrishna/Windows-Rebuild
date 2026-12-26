@@ -19,3 +19,37 @@ This repository (`D:\Backup\Windows-Rebuild`) is the source of truth for a porta
 - `modules\Common.ps1` — shared helpers (`BackupRoot` / `LogRoot` point to `D:\Backup\Windows-Rebuild-State\`)
 - `apps\HealthCheck.ps1` — full environment verification
 - `docs\` — layout, install, update, remove, Docker/n8n, troubleshooting guides
+
+## File Reference
+
+### Root
+- `Setup-DevelopmentEnvironment.ps1` — Main orchestrator (`-Component <Name>`)
+- `README.md` — Short overview, quick-start, and doc links
+- `AGENTS.md` — Rules & file map for AI assistants
+
+### `config\`
+- `environment.json` — Canonical `D:\` roots, app paths, package caches, DB data, Android paths
+- `applications.json` — GUI/CLI registry used to create Start Menu shortcuts (Windows Search)
+- `visual-studio.vsconfig` — Visual Studio 2026 workload config (used by `InstallVisualStudio.ps1` & `RecoverVisualStudio.ps1`)
+
+### `modules\`
+- `Preflight.ps1` — Checks execution policy (`RemoteSigned`), `D:` availability, required files, and User `PATH` safety
+- `Common.ps1` — Shared helpers (`Add-ToPath`, `Remove-FromPath`, `Set-EnvironmentVariableSafe`, `Ensure-Directory`, logging, `BackupRoot`/`LogRoot`)
+- `Environment.ps1` — Creates canonical directories and sets core persistent env vars (`DEV_ROOT`, `ANDROID_HOME`, etc.)
+- `Applications.ps1` — Reads `config\applications.json` to create Start Menu shortcuts and optional `.cmd` launchers
+
+### `apps\`
+- `apps\*.ps1` — One script per tool/runtime to validate and configure it on `D:`
+- `apps\HealthCheck.ps1` — Full read-only environment verification (`-Component HealthCheck`)
+- `apps\backup\` — Backup utilities (`Backup-OpenCode.ps1`)
+- `apps\recovery\` — Recovery scripts (`DockerRecover.ps1`, `RecoverVisualStudio.ps1`)
+- `apps\repair\` — Repair scripts (`DockerStartRepair.ps1`)
+
+### `docs\`
+- `01-layout.md` — `D:\` drive map (portable vs. Docker vs. data)
+- `02-install.md` — Fresh Windows rebuild & adding a new tool
+- `03-update.md` — Updating existing tools safely
+- `04-remove.md` — Removing a tool cleanly
+- `05-troubleshooting.md` — Common fixes & recovery script guide
+- `docker-n8n.md` — Local `n8n` Docker startup & health check
+- `Enable Long Paths in Windows.txt` — Enabling Win32 long-path support

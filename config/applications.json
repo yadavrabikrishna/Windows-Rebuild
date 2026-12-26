@@ -226,6 +226,74 @@
                                 "command": "yt-dlp",
                                 "path": "D:\\Apps\\Portable\\yt-dlp"
                             }
+                        },
+                        {
+                            "id": "android-studio",
+                            "name": "Android Studio",
+                            "category": "Development",
+                            "root": "D:\\Apps\\Android Studio",
+                            "launch": {
+                                "enabled": true,
+                                "name": "Android Studio",
+                                "executable": "bin\\studio64.exe",
+                                "startMenu": true,
+                                "launcher": false,
+                                "launcherCommand": "android-studio"
+                            },
+                            "cli": {
+                                "enabled": false
+                            }
+                        },
+                        {
+                            "id": "mysql-workbench",
+                            "name": "MySQL Workbench",
+                            "category": "Database",
+                            "root": "D:\\Apps\\Database\\MySQL\\MySQL Workbench 26.7.0",
+                            "launch": {
+                                "enabled": true,
+                                "name": "MySQL Workbench",
+                                "executable": "MySQL Workbench.exe",
+                                "startMenu": true,
+                                "launcher": false,
+                                "launcherCommand": "mysql-workbench"
+                            },
+                            "cli": {
+                                "enabled": false
+                            }
+                        },
+                        {
+                            "id": "mongodb-compass",
+                            "name": "MongoDB Compass",
+                            "category": "Database",
+                            "root": "D:\\Apps\\Database\\MongoDB\\Compass",
+                            "launch": {
+                                "enabled": true,
+                                "name": "MongoDB Compass",
+                                "executable": "MongoDBCompass.exe",
+                                "startMenu": true,
+                                "launcher": false,
+                                "launcherCommand": "mongodb-compass"
+                            },
+                            "cli": {
+                                "enabled": false
+                            }
+                        },
+                        {
+                            "id": "visual-studio",
+                            "name": "Visual Studio 2026",
+                            "category": "Development",
+                            "root": "D:\\Apps\\VisualStudio\\Community2026",
+                            "launch": {
+                                "enabled": true,
+                                "name": "Visual Studio 2026",
+                                "executable": "Common7\\IDE\\devenv.exe",
+                                "startMenu": true,
+                                "launcher": false,
+                                "launcherCommand": "visual-studio"
+                            },
+                            "cli": {
+                                "enabled": false
+                            }
                         }
                      ]
 }
