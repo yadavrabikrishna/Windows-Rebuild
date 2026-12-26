@@ -13,8 +13,8 @@ This document describes where portable applications, SDKs, caches, data, backups
 
 | Directory | Purpose |
 |---|---|
-| `D:\Apps\` | Portable tools (`Portable\`), Android Studio, Docker, MySQL, Visual Studio, Utilities |
-| `D:\Dev\` | Development projects (`Projects\`, `RN\`) and SDKs (`SDK\Android`, `SDK\flutter`) |
+| `D:\Apps\` | Portable tools (`Portable\`), Android Studio, Docker, MySQL, Visual Studio, Utilities and SDKs (`SDK\Android`, `SDK\flutter`)|
+| `D:\Dev\` | Development projects (`Projects\`, `RN\`) |
 | `D:\Data\` | Persistent app & database data (`Android\`, `Databases\`, `Docker\`, `Expo\`, `Media\`, `OpenCode\`) |
 | `D:\Packages\` | Package manager caches (`Composer\`, `Flutter\`, `Gradle\`, `npm-cache\`, `Python\`, `VisualStudio\`) |
 | `D:\Media\` | Personal media files |

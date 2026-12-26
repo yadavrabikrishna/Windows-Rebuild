@@ -8,7 +8,7 @@ Write-Host "=============================================" -ForegroundColor Cyan
 Write-Host " Android Development Tool Validation" -ForegroundColor Cyan
 Write-Host "=============================================" -ForegroundColor Cyan
 
-$sdk = "D:\Dev\SDK\Android"
+$sdk = "D:\Apps\SDK\Android"
 $studio = "D:\Apps\Android Studio\bin\studio64.exe"
 $androidUserHome = "D:\Data\Android\User"
 $androidDebugKeystore = Join-Path $androidUserHome "debug.keystore"

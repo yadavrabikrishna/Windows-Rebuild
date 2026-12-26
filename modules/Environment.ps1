@@ -9,7 +9,6 @@ $config = Get-EnvironmentConfig
 $directories = @(
     $config.roots.dev
     $config.roots.projects
-    $config.roots.tools
     $config.roots.sdk
     $config.roots.data
     $config.roots.packages
@@ -44,7 +43,6 @@ foreach ($directory in $directories) {
 
 Set-EnvironmentVariableSafe "DEV_ROOT" $config.roots.dev
 Set-EnvironmentVariableSafe "PROJECTS" $config.roots.projects
-Set-EnvironmentVariableSafe "DEV_TOOLS" $config.roots.tools
 Set-EnvironmentVariableSafe "DEV_SDK" $config.roots.sdk
 Set-EnvironmentVariableSafe "DEV_DATA" $config.roots.data
 Set-EnvironmentVariableSafe "DEV_PACKAGES" $config.roots.packages

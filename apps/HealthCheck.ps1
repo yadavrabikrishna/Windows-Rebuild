@@ -149,7 +149,6 @@ Write-Step "Persistent environment variables"
 $expectedEnvironment = [ordered]@{
     DEV_ROOT = [string]$config.roots.dev
     PROJECTS = [string]$config.roots.projects
-    DEV_TOOLS = [string]$config.roots.tools
     DEV_SDK = [string]$config.roots.sdk
     DEV_DATA = [string]$config.roots.data
     DEV_PACKAGES = [string]$config.roots.packages
@@ -427,7 +426,7 @@ Test-Health "Dart command runs" {
 
 Write-Step "Android development tools"
 
-$androidSdk = "D:\Dev\SDK\Android"
+$androidSdk = "D:\Apps\SDK\Android"
 $androidStudio = "D:\Apps\Android Studio\bin\studio64.exe"
 $androidAdb = Join-Path $androidSdk "platform-tools\adb.exe"
 $androidEmulator = Join-Path $androidSdk "emulator\emulator.exe"

@@ -96,7 +96,6 @@ if ($null -eq $config.roots) {
 $requiredRoots = @(
     $config.roots.dev,
     $config.roots.projects,
-    $config.roots.tools,
     $config.roots.sdk,
     $config.roots.data,
     $config.roots.packages,

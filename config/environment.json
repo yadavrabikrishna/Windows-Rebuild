@@ -2,8 +2,7 @@
     "roots":  {
                   "dev":  "D:\\Dev",
                   "projects":  "D:\\Dev\\Projects",
-                  "tools":  "D:\\Dev\\Tools",
-                  "sdk":  "D:\\Dev\\SDK",
+                  "sdk":  "D:\\Apps\\SDK",
                   "data":  "D:\\Data",
                   "packages":  "D:\\Packages",
                   "apps":  "D:\\Apps",
@@ -42,7 +41,7 @@
                          "redis":  "D:\\Data\\Databases\\Redis"
                      },
     "android": {
-        "sdk": "D:\\Dev\\SDK\\Android",
+        "sdk": "D:\\Apps\\SDK\\Android",
         "avd": "D:\\Data\\Android\\avd",
         "gradle": "D:\\Packages\\Gradle"
     }
