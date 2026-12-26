@@ -155,7 +155,7 @@
                             "id": "mongodb",
                             "name": "MongoDB",
                             "category": "Database",
-                            "root": "D:\\Apps\\Portable\\MongoDB",
+                            "root": "D:\\Apps\\Database\\MongoDB",
                             "launch": {
                                 "enabled": false,
                                 "name": "MongoDB",
@@ -167,7 +167,7 @@
                             "cli": {
                                 "enabled": true,
                                 "command": "mongosh",
-                                "path": "D:\\Apps\\Portable\\MongoDB\\Shell\\bin"
+                                "path": "D:\\Apps\\Database\\MongoDB\\Shell\\bin"
                             }
                          },
                         {

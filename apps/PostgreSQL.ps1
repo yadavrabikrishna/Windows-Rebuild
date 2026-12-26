@@ -24,7 +24,7 @@ $ErrorActionPreference = "Stop"
 
 Write-Step "Validating PostgreSQL 18 installation"
 
-$installRoot = "D:\Apps\Portable\PostgreSQL\18"
+$installRoot = "D:\Apps\Database\PostgreSQL\18"
 $binRoot = Join-Path $installRoot "bin"
 $dataRoot = "D:\Data\Databases\PostgreSQL\18\data"
 $serviceName = "postgresql-x64-18"

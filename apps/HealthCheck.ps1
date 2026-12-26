@@ -665,7 +665,7 @@ Test-HealthWarning "MySQL97 service is running and Automatic" {
 }
 Write-Step "PostgreSQL command-line tools and service"
 
-$postgresRoot = "D:\Apps\Portable\PostgreSQL\18"
+$postgresRoot = "D:\Apps\Database\PostgreSQL\18"
 $postgresBin = Join-Path $postgresRoot "bin"
 $postgresData = "D:\Data\Databases\PostgreSQL\18\data"
 $postgresServiceName = "postgresql-x64-18"
@@ -776,7 +776,7 @@ Test-HealthWarning "PostgreSQL service is running and Automatic" {
 }
 Write-Step "MongoDB"
 
-$mongoRoot = "D:\Apps\Portable\MongoDB"
+$mongoRoot = "D:\Apps\Database\MongoDB"
 $mongoServer = Join-Path $mongoRoot "Server\9.0\bin\mongod.exe"
 $mongoShell = Join-Path $mongoRoot "Shell\bin\mongosh.exe"
 $mongoConfig = Join-Path $mongoRoot "mongod.cfg"

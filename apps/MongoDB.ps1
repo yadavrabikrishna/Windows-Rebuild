@@ -13,7 +13,7 @@ Write-Step 'MongoDB portable installation and service'
 
 $config = Get-EnvironmentConfig
 
-$mongoRoot = Join-Path $config.roots.portableApps 'MongoDB'
+$mongoRoot = [string]$config.applications.mongodb
 $serverBin = Join-Path $mongoRoot 'Server\9.0\bin'
 $shellBin = Join-Path $mongoRoot 'Shell\bin'
 
@@ -281,7 +281,7 @@ Set-MongoDBShortcut `
 
 # Compass is optional. Never install it or create a broken shortcut automatically.
 $compassCandidates = @(
-    'D:\Apps\Portable\MongoDB\Compass\MongoDBCompass.exe',
+    'D:\Apps\Database\MongoDB\Compass\MongoDBCompass.exe',
     (Join-Path $env:LOCALAPPDATA 'Programs\MongoDB Compass\MongoDBCompass.exe'),
     (Join-Path $env:ProgramFiles 'MongoDB Compass\MongoDBCompass.exe'),
     (Join-Path $env:ProgramFiles 'MongoDB Compass\Compass.exe')
