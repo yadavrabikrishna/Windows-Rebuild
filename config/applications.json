@@ -42,7 +42,7 @@
                              "id":  "nodejs",
                              "name":  "Node.js",
                              "category":  "Development",
-                             "root":  "D:\\Apps\\Portable\\node-v24.21.0-win-x64",
+                             "root":  "D:\\Apps\\Portable\\NodeJS",
                              "launch":  {
                                             "enabled":  false,
                                             "name":  "Node.js",
@@ -54,7 +54,7 @@
                              "cli":  {
                                          "enabled":  true,
                                          "command":  "node",
-                                         "path":  "D:\\Apps\\Portable\\node-v24.21.0-win-x64"
+                                         "path":  "D:\\Apps\\Portable\\NodeJS"
                                      }
                          },
                          {

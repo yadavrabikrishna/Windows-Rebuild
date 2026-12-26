@@ -16,7 +16,7 @@
     "applications":  {
                          "git":  "D:\\Apps\\Portable\\Git",
                          "vscode":  "D:\\Apps\\Portable\\VSCode",
-                         "nodejs":  "D:\\Apps\\Portable\\node-v24.21.0-win-x64",
+                         "nodejs":  "D:\\Apps\\Portable\\NodeJS",
                          "pnpm":  "D:\\Apps\\Portable\\pnpm",
                          "php":  "D:\\Apps\\Portable\\PHP\\php-8.5.11",
                          "composer":  "D:\\Apps\\Portable\\Composer",

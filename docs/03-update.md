@@ -27,3 +27,4 @@ Set-Location "D:\Backup\Windows-Rebuild"
 
 - **Java:** `D:\Apps\Portable\Java\jdk-21` is configured as default (`JAVA_HOME`) and must remain **first** in persistent User `PATH`. If another script moves `PATH` entries, re-run `.\Setup-DevelopmentEnvironment.ps1 -Component Java`.
 - **Databases (MySQL, PostgreSQL, MongoDB):** Back up your data before any major-version upgrade. Never delete or re-initialize existing data directories under `D:\Data\Databases\`.
+- **Node.js:** Installed in `D:\Apps\Portable\NodeJS` (version-free folder name). Before replacing the folder, run `npm ls -g --depth=0` to record global packages, then reinstall them afterwards (e.g., `npm install -g @expo/ngrok eas-cli json-server`).

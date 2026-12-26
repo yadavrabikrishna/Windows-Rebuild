@@ -25,7 +25,7 @@ $PythonExe = Join-Path $PythonRuntime 'python.exe'
 $PythonScripts = Join-Path $PythonRuntime 'Scripts'
 
 $PythonPackages = [string]$config.packageCaches.python
-$PythonManagerMsix = Join-Path $PythonPackages 'python-manager-26.4.msix'
+$PythonManagerMsix = Join-Path $PythonPackages 'python-manager-26.5.msix'
 $PipCache = Join-Path $PythonPackages 'pip-cache'
 $ProjectsRoot = [string]$config.roots.projects
 
