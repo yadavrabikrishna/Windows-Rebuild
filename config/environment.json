@@ -1,0 +1,49 @@
+{
+    "roots":  {
+                  "dev":  "D:\\Dev",
+                  "projects":  "D:\\Dev\\Projects",
+                  "tools":  "D:\\Dev\\Tools",
+                  "sdk":  "D:\\Dev\\SDK",
+                  "data":  "D:\\Data",
+                  "packages":  "D:\\Packages",
+                  "apps":  "D:\\Apps",
+                  "portableApps":  "D:\\Apps\\Portable",
+                  "utilities":  "D:\\Apps\\Utilities",
+                  "backup":  "D:\\Backup",
+                  "downloads":  "D:\\Downloads",
+                  "temp":  "D:\\Temp",
+                  "rebuild":  "D:\\Backup\\Windows-Rebuild"
+              },
+    "applications":  {
+                         "git":  "D:\\Apps\\Portable\\Git",
+                         "vscode":  "D:\\Apps\\Portable\\VSCode",
+                         "nodejs":  "D:\\Apps\\Portable\\node-v24.21.0-win-x64",
+                         "pnpm":  "D:\\Apps\\Portable\\pnpm",
+                         "php":  "D:\\Apps\\Portable\\PHP\\php-8.5.11",
+                         "composer":  "D:\\Apps\\Portable\\Composer",
+                         "python":  "D:\\Apps\\Portable\\Python",
+                         "java":  "D:\\Apps\\Portable\\Java\\jdk-21",
+                         "mongodb": "D:\\Apps\\Portable\\MongoDB",
+                         "ffmpeg": "D:\\Apps\\Portable\\FFmpeg",
+                         "edgetts": "D:\\Apps\\Portable\\EdgeTTS",
+                         "ytdlp": "D:\\Apps\\Portable\\yt-dlp"
+                     },
+    "packageCaches":  {
+                          "npm":  "D:\\Packages\\npm",
+                          "pnpm":  "D:\\Apps\\Portable\\pnpm-store",
+                          "composer":  "D:\\Packages\\Composer",
+                          "python":  "D:\\Packages\\Python",
+                          "nuget":  "D:\\Packages\\NuGet"
+                      },
+    "databaseData":  {
+                         "mysql":  "D:\\Data\\Databases\\MySQL",
+                         "postgresql":  "D:\\Data\\Databases\\PostgreSQL",
+                         "mongodb":  "D:\\Data\\Databases\\MongoDB",
+                         "redis":  "D:\\Data\\Databases\\Redis"
+                     },
+    "android": {
+        "sdk": "D:\\Dev\\SDK\\Android",
+        "avd": "D:\\Data\\Android\\avd",
+        "gradle": "D:\\Packages\\Gradle"
+    }
+}

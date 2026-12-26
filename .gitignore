@@ -1,0 +1,17 @@
+# Runtime state (stored externally in D:\Backup\Windows-Rebuild-State\)
+backups/
+logs/
+audit/
+OpenCode/
+
+# Backup / temp / log files
+*.bak
+*.log
+*.tmp
+*.csv
+
+# Secrets & keys
+*.key
+*.pem
+*.env
+.env.*

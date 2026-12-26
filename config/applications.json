@@ -1,0 +1,231 @@
+﻿{
+    "applications":  [
+                         {
+                             "id":  "git",
+                             "name":  "Git",
+                             "category":  "Development",
+                             "root":  "D:\\Apps\\Portable\\Git",
+                             "launch":  {
+                                            "enabled":  true,
+                                            "name":  "Git Bash",
+                                            "executable":  "git-bash.exe",
+                                            "startMenu":  true,
+                                            "launcher":  true,
+                                            "launcherCommand":  "git-bash"
+                                        },
+                             "cli":  {
+                                         "enabled":  true,
+                                         "command":  "git",
+                                         "path":  "D:\\Apps\\Portable\\Git\\cmd"
+                                     }
+                         },
+                         {
+                             "id":  "vscode",
+                             "name":  "Visual Studio Code",
+                             "category":  "Development",
+                             "root":  "D:\\Apps\\Portable\\VSCode",
+                             "launch":  {
+                                            "enabled":  true,
+                                            "name":  "Visual Studio Code",
+                                            "executable":  "Code.exe",
+                                            "startMenu":  true,
+                                            "launcher":  true,
+                                            "launcherCommand":  "vscode"
+                                        },
+                             "cli":  {
+                                         "enabled":  true,
+                                         "command":  "code",
+                                         "path":  "D:\\Apps\\Portable\\VSCode\\bin"
+                                     }
+                         },
+                         {
+                             "id":  "nodejs",
+                             "name":  "Node.js",
+                             "category":  "Development",
+                             "root":  "D:\\Apps\\Portable\\node-v24.21.0-win-x64",
+                             "launch":  {
+                                            "enabled":  false,
+                                            "name":  "Node.js",
+                                            "executable":  "node.exe",
+                                            "startMenu":  false,
+                                            "launcher":  false,
+                                            "launcherCommand":  "node"
+                                        },
+                             "cli":  {
+                                         "enabled":  true,
+                                         "command":  "node",
+                                         "path":  "D:\\Apps\\Portable\\node-v24.21.0-win-x64"
+                                     }
+                         },
+                         {
+                             "id":  "pnpm",
+                             "name":  "pnpm",
+                             "category":  "Development",
+                             "root":  "D:\\Apps\\Portable\\pnpm",
+                             "launch":  {
+                                            "enabled":  false,
+                                            "name":  "pnpm",
+                                            "executable":  "pnpm.exe",
+                                            "startMenu":  false,
+                                            "launcher":  false,
+                                            "launcherCommand":  "pnpm"
+                                        },
+                             "cli":  {
+                                         "enabled":  true,
+                                         "command":  "pnpm",
+                                         "path":  "D:\\Apps\\Portable\\pnpm"
+                                     }
+                         },
+                         {
+                             "id":  "php",
+                             "name":  "PHP",
+                             "category":  "Development",
+                             "root":  "D:\\Apps\\Portable\\PHP\\php-8.5.11",
+                             "launch":  {
+                                            "enabled":  false,
+                                            "name":  "PHP",
+                                            "executable":  "php.exe",
+                                            "startMenu":  false,
+                                            "launcher":  false,
+                                            "launcherCommand":  "php"
+                                        },
+                             "cli":  {
+                                         "enabled":  true,
+                                         "command":  "php",
+                                         "path":  "D:\\Apps\\Portable\\PHP\\php-8.5.11"
+                                     }
+                         },
+                         {
+                             "id":  "composer",
+                             "name":  "Composer",
+                             "category":  "Development",
+                             "root":  "D:\\Apps\\Portable\\Composer",
+                             "launch":  {
+                                            "enabled":  false,
+                                            "name":  "Composer",
+                                            "executable":  "composer.cmd",
+                                            "startMenu":  false,
+                                            "launcher":  false,
+                                            "launcherCommand":  "composer"
+                                        },
+                             "cli":  {
+                                         "enabled":  true,
+                                         "command":  "composer",
+                                         "path":  "D:\\Apps\\Portable\\Composer"
+                                     }
+                         },
+                         {
+                             "id":  "python",
+                             "name":  "Python",
+                             "category":  "Development",
+                             "root":  "D:\\Apps\\Portable\\Python\\Python315",
+                             "launch":  {
+                                            "enabled":  false,
+                                            "name":  "Python",
+                                            "executable":  "python.exe",
+                                            "startMenu":  false,
+                                            "launcher":  false,
+                                            "launcherCommand":  "python"
+                                        },
+                             "cli":  {
+                                         "enabled":  true,
+                                         "command":  "python",
+                                         "path":  "D:\\Apps\\Portable\\Python\\Python315"
+                                     }
+                         },
+                         {
+                             "id":  "docker",
+                             "name":  "Docker Desktop",
+                             "root":  "D:\\Apps\\Docker\\Docker",
+                             "launch":  {
+                                            "enabled":  true,
+                                            "executable":  "Docker Desktop.exe",
+                                            "launcherCommand":  "docker-desktop",
+                                            "launcher":  false,
+                                            "startMenu":  true,
+                                            "name":  "Docker Desktop"
+                                        },
+                             "cli":  {
+                                         "enabled":  true,
+                                         "command":  "docker",
+                                         "path":  "D:\\Apps\\Docker\\Docker\\resources\\bin"
+                                     }
+                         },
+                         {
+                            "id": "mongodb",
+                            "name": "MongoDB",
+                            "category": "Database",
+                            "root": "D:\\Apps\\Portable\\MongoDB",
+                            "launch": {
+                                "enabled": false,
+                                "name": "MongoDB",
+                                "executable": "Server\\9.0\\bin\\mongod.exe",
+                                "startMenu": false,
+                                "launcher": false,
+                                "launcherCommand": "mongod"
+                            },
+                            "cli": {
+                                "enabled": true,
+                                "command": "mongosh",
+                                "path": "D:\\Apps\\Portable\\MongoDB\\Shell\\bin"
+                            }
+                         },
+                        {
+                            "id": "ffmpeg",
+                            "name": "FFmpeg",
+                            "category": "Media",
+                            "root": "D:\\Apps\\Portable\\FFmpeg",
+                            "launch": {
+                                "enabled": false,
+                                "name": "FFmpeg",
+                                "executable": "ffmpeg.exe",
+                                "startMenu": false,
+                                "launcher": false,
+                                "launcherCommand": "ffmpeg"
+                            },
+                            "cli": {
+                                "enabled": true,
+                                "command": "ffmpeg",
+                                "path": "D:\\Apps\\Portable\\FFmpeg"
+                            }
+                        },
+                        {
+                            "id": "edgetts",
+                            "name": "EdgeTTS",
+                            "category": "Media",
+                            "root": "D:\\Apps\\Portable\\EdgeTTS",
+                            "launch": {
+                                "enabled": false,
+                                "name": "EdgeTTS",
+                                "executable": "venv\\Scripts\\edge-tts.exe",
+                                "startMenu": false,
+                                "launcher": false,
+                                "launcherCommand": "edge-tts"
+                            },
+                            "cli": {
+                                "enabled": true,
+                                "command": "edge-tts",
+                                "path": "D:\\Apps\\Portable\\EdgeTTS\\venv\\Scripts"
+                            }
+                        },
+                        {
+                            "id": "ytdlp",
+                            "name": "yt-dlp",
+                            "category": "Media",
+                            "root": "D:\\Apps\\Portable\\yt-dlp",
+                            "launch": {
+                                "enabled": false,
+                                "name": "yt-dlp",
+                                "executable": "yt-dlp.exe",
+                                "startMenu": false,
+                                "launcher": false,
+                                "launcherCommand": "yt-dlp"
+                            },
+                            "cli": {
+                                "enabled": true,
+                                "command": "yt-dlp",
+                                "path": "D:\\Apps\\Portable\\yt-dlp"
+                            }
+                        }
+                     ]
+}
