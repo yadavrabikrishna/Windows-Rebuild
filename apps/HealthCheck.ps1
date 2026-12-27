@@ -1042,6 +1042,33 @@ if ($script:HealthWarnings -gt 0) {
 } else {
     Write-Host "[PASS] Windows-Rebuild health check passed." -ForegroundColor Green
 }
+# BEGIN Blender health checks
+Write-Step "Blender"
 
+$blenderRoot = [string]$config.applications.blender
+$blenderExe  = Join-Path $blenderRoot "blender.exe"
+
+Test-Health "Blender executable exists" {
+    if (-not (Test-Path -LiteralPath $blenderExe -PathType Leaf)) {
+        throw "Missing executable: $blenderExe"
+    }
+    return $true
+}
+
+Test-HealthWarning "Blender directory is in persistent User PATH" {
+    $expected = Normalize-PathForComparison $blenderRoot
+    if ($userPathNormalized -notcontains $expected) {
+        throw "Not in User PATH: $blenderRoot"
+    }
+    return $true
+}
+
+Test-HealthWarning "Blender command resolves in current process" {
+    if ($null -eq (Get-Command "blender" -ErrorAction SilentlyContinue)) {
+        throw "Command 'blender' not found on current process PATH. Open a fresh PowerShell window."
+    }
+    return $true
+}
+# END Blender health checks
 
 

@@ -294,6 +294,25 @@
                             "cli": {
                                 "enabled": false
                             }
+                        },
+                        {
+                            "id": "blender",
+                            "name": "Blender",
+                            "category": "Media",
+                            "root": "D:\\Apps\\Portable\\Blender",
+                            "launch": {
+                                "enabled": true,
+                                "name": "Blender",
+                                "executable": "blender.exe",
+                                "startMenu": true,
+                                "launcher": false,
+                                "launcherCommand": "blender"
+                            },
+                            "cli": {
+                                "enabled": true,
+                                "command": "blender",
+                                "path": "D:\\Apps\\Portable\\Blender"
+                            }
                         }
                      ]
 }

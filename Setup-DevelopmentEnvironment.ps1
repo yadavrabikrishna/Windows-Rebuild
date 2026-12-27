@@ -24,6 +24,7 @@ param(
         "PostgreSQL",
         "MongoDB",
         "MediaTools",
+        "Blender",
         "WindowsFeatures",
         "Applications",
         "HealthCheck"
@@ -235,6 +236,13 @@ $componentModules = @{
             Name = "MediaTools.ps1"
         }
     )
+
+    Blender = @(
+        @{
+            Path = "apps\Blender.ps1"
+            Name = "Blender.ps1"
+        }
+    )
     
     HealthCheck = @(
         @{
@@ -299,6 +307,10 @@ $componentModules = @{
         @{
             Path = "apps\MediaTools.ps1"
             Name = "MediaTools.ps1"
+        },
+        @{
+            Path = "apps\Blender.ps1"
+            Name = "Blender.ps1"
         },
         @{ 
             Path = "apps\Docker.ps1";
