@@ -221,7 +221,7 @@ foreach ($app in $applications) {
 
 Write-Step "PHP"
 $phpRoot = [Environment]::GetEnvironmentVariable("PHP_ROOT", "User")
-if ([string]::IsNullOrWhiteSpace($phpRoot)) { $phpRoot = Join-Path ([string]$config.roots.portableApps) "PHP\php-8.5.11" }
+if ([string]::IsNullOrWhiteSpace($phpRoot)) { $phpRoot = Join-Path ([string]$config.roots.portableApps) "PHP\php-8.6.1" }
 $phpExe = Join-Path $phpRoot "php.exe"
 Test-Health "PHP executable exists" {
     if (-not (Test-Path -LiteralPath $phpExe -PathType Leaf)) { throw "Missing: $phpExe" }
@@ -229,7 +229,7 @@ Test-Health "PHP executable exists" {
 }
 Test-Health "PHP runs" {
     $output = Invoke-ExeAndGetOutput -Executable $phpExe -Arguments @("--version")
-    Assert-OutputMatches -Output $output -Pattern "PHP\s+8\.5\.11" -Expected "PHP 8.5.11"
+    Assert-OutputMatches -Output $output -Pattern "PHP\s+8\.6\.1" -Expected "PHP 8.6.1"
     return $true
 }
 
@@ -254,7 +254,7 @@ Test-Health "Composer command and PHAR exist" {
 }
 Test-Health "Composer runs" {
     $output = Invoke-CmdAndGetOutput -CommandFile $composerCmd -Arguments @("--version")
-    Assert-OutputMatches -Output $output -Pattern "Composer version\s+2\.10\.3" -Expected "Composer 2.10.3"
+    Assert-OutputMatches -Output $output -Pattern "Composer version\s+2\.11\.4" -Expected "Composer 2.11.4"
     return $true
 }
 

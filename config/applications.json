@@ -80,7 +80,7 @@
                              "id":  "php",
                              "name":  "PHP",
                              "category":  "Development",
-                             "root":  "D:\\Apps\\Portable\\PHP\\php-8.5.11",
+                             "root":  "D:\\Apps\\Portable\\PHP\\php-8.6.1",
                              "launch":  {
                                             "enabled":  false,
                                             "name":  "PHP",
@@ -92,7 +92,7 @@
                              "cli":  {
                                          "enabled":  true,
                                          "command":  "php",
-                                         "path":  "D:\\Apps\\Portable\\PHP\\php-8.5.11"
+                                         "path":  "D:\\Apps\\Portable\\PHP\\php-8.6.1"
                                      }
                          },
                          {
